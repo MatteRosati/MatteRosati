@@ -31,45 +31,45 @@
 
 ## About Me
 
-- 🛡️ Cybersecurity Engineer interested in both offensive and defensive security
-- 🔍 Working on security and risk assessment
-- ⚙️ Interested on security automation, scripting and internal tooling
-- 💻 Interested in software engineering
-- 🔐 Interested in identity security and Active Directory environments
-- 🌱 Working on expanding my knowledge of cloud security, IAM and GRC
+- Cybersecurity Engineer interested in both offensive and defensive security
+- Working on security and risk assessment
+- Interested on security automation, scripting and internal tooling
+- Interested in software engineering
+- Interested in identity security and Active Directory environments
+- Working on expanding my knowledge of cloud security, IAM and GRC
 
 ---
 
 ## Experience
 
-### 🎓 University of Parma - Bachelor of Science in Computer Science [2022 – 2025]
+### University of Parma - Bachelor of Science in Computer Science [2022 – 2025]
 
-### 🛡️ Mead Informatica - Cybersecurity Specialist [2025 – Present]
+### Mead Informatica - Cybersecurity Specialist [2025 – Present]
 
 ---
 
 ## Main areas of activity:
 
-- 🔍 Vulnerability & Risk Management
-- 🔍 Web Application Scan & Assessment
-- 📊 Cyber Risk Analysis and Remediation Tracking
-- 🛡️ Active Directory Security Assessments
-- 🌐 Threat Intelligence and OSINT Investigations
-- 🎣 Ethical Phishing Campaigns
-- ⚙️ Security Automation and Internal Tooling
-- 🔎 EDR & XDR platform configuration & management
-- 📄 Security Reporting and Technical Documentation
-- 🖥️ Endpoint & Infrastructure Security
+- Vulnerability & Risk Management
+- Web Application Scan & Assessment
+- Cyber Risk Analysis and Remediation Tracking
+- Active Directory Security Assessments
+- Threat Intelligence and OSINT Investigations
+- Ethical Phishing Campaigns
+- Security Automation and Internal Tooling
+- EDR & XDR platform configuration & management
+- Security Reporting and Technical Documentation
+- Endpoint & Infrastructure Security
 
 ---
 
 ## Areas of Interest
 
-- ☁️ Cloud Security
-- 🏛️ Governance, Risk and Compliance
-- 🔴 Red Team Methodologies
-- 🔵 Blue Team Operations
-- 🕵️ Threat Intelligence and Digital Reconnaissance
+- Cloud Security
+- Governance, Risk and Compliance
+- Red Team Methodologies
+- Blue Team Operations
+- Threat Intelligence and Digital Reconnaissance
 
 ---
 
