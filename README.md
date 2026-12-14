@@ -8,25 +8,6 @@
   Passionate about offensive and defensive security, infrastructure, scripting and software engineering. 
 </p>
 
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Python-Scripting-3776AB?style=flat-square&logo=python&logoColor=white"
-    alt="Python"
-  />
-  <img
-    src="https://img.shields.io/badge/Linux-Daily-FCC624?style=flat-square&logo=linux&logoColor=black"
-    alt="Linux"
-  />
-  <img
-    src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"
-    alt="Docker"
-  />
-  <img
-    src="https://img.shields.io/badge/Cybersecurity-Engineer-CB2D3E?style=flat-square"
-    alt="Cybersecurity Engineer"
-  />
-</p>
-
 ---
 
 ## About Me
